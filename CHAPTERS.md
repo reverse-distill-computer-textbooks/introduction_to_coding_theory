@@ -1,0 +1,15 @@
+# Chapter index
+
+- [Start here](start.md)
+- [Chapter 1. Mathematical tools for coding](chapters/01.md)
+- [Chapter 2. Reliable transmission below capacity](chapters/02.md)
+- [Chapter 3. Building and decoding linear block codes](chapters/03.md)
+- [Chapter 4. Constructing codes with useful structure](chapters/04.md)
+- [Chapter 5. Bounding how many messages a code can carry](chapters/05.md)
+- [Chapter 6. Cyclic codes through polynomials and roots](chapters/06.md)
+- [Chapter 7. When Hamming space packs exactly or uniformly](chapters/07.md)
+- [Chapter 8. From Vandermonde checks to Goppa constructions](chapters/08.md)
+- [Chapter 9. Algebraic families with both distance and rate](chapters/09.md)
+- [Chapter 10. Error control for integer arithmetic](chapters/10.md)
+- [Chapter 11. Streaming redundancy with convolutional codes](chapters/11.md)
+- [Back matter. Finding hints, sources, and notation](chapters/back-matter.md)

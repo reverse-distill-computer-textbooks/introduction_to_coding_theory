@@ -1,0 +1,67 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "Chapter 1. Mathematical tools for coding",
+    "part": "Preparation"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "Chapter 2. Reliable transmission below capacity",
+    "part": "Core chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "Chapter 3. Building and decoding linear block codes",
+    "part": "Core chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "Chapter 4. Constructing codes with useful structure",
+    "part": "Core chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "Chapter 5. Bounding how many messages a code can carry",
+    "part": "Core chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "Chapter 6. Cyclic codes through polynomials and roots",
+    "part": "Core chapters"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "Chapter 7. When Hamming space packs exactly or uniformly",
+    "part": "Special topics"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "Chapter 8. From Vandermonde checks to Goppa constructions",
+    "part": "Special topics"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "Chapter 9. Algebraic families with both distance and rate",
+    "part": "Special topics"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "Chapter 10. Error control for integer arithmetic",
+    "part": "Special topics"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "Chapter 11. Streaming redundancy with convolutional codes",
+    "part": "Special topics"
+  },
+  {
+    "file": "chapters/back-matter.md",
+    "title": "Back matter. Finding hints, sources, and notation",
+    "part": "Back matter"
+  }
+]

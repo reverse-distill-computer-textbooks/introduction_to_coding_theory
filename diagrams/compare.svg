@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 210" role="img" aria-labelledby="t d">
+<title id="t">The fault model determines what a check can promise</title><desc id="d">Parallel examples compare integer addition and a noisy serial link.</desc>
+<rect width="680" height="210" rx="14" fill="#eef6ff"/>
+<g fill="#18324d" font-family="system-ui,sans-serif" font-size="18"><text x="26" y="42" font-weight="bold">Match a check to its fault model</text>
+<text x="26" y="94">Integer adder</text><text x="176" y="94">→ exact sum of multiples →</text><text x="450" y="94">Residue check</text>
+<text x="26" y="143">Noisy stream</text><text x="176" y="143">→ shared encoder history →</text><text x="450" y="143">Trellis path</text>
+<text x="26" y="183" font-size="14">Single-bit detection is a guarantee; maximum likelihood is a decision rule.</text></g></svg>
